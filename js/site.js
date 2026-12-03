@@ -278,7 +278,9 @@ function renderCatalogo() {
     if (!banner) return;
     const lista =
       estado.vista === "archivo"
-        ? DROPS.filter((d) => estadoDrop(d) === "archivado").sort((a, b) => b.id - a.id)
+        ? DROPS.filter((d) => estadoDrop(d) === "archivado").sort(
+            (a, b) => b.id - a.id,
+          )
         : DROPS.filter((d) => estadoDrop(d) !== "archivado");
     banner.innerHTML = lista.map((d) => franjaDrop(d)).join("");
     pintarCuentas();
@@ -642,13 +644,25 @@ function initReveal() {
 }
 
 // ---------- DROPS: tarjetas, cuenta atrás, ticker y calendario ----------
-const UNIDADES_CUENTA = [["d", "días"], ["h", "horas"], ["m", "min"], ["s", "seg"]];
+const UNIDADES_CUENTA = [
+  ["d", "días"],
+  ["h", "horas"],
+  ["m", "min"],
+  ["s", "seg"],
+];
 
 function bloqueCuenta(ms) {
   return (
-    '<div class="cuenta" data-cuenta="' + ms + '" role="timer">' +
+    '<div class="cuenta" data-cuenta="' +
+    ms +
+    '" role="timer">' +
     UNIDADES_CUENTA.map(
-      ([k, l]) => '<div class="cuenta-box"><b data-u="' + k + '">00</b><span>' + l + "</span></div>",
+      ([k, l]) =>
+        '<div class="cuenta-box"><b data-u="' +
+        k +
+        '">00</b><span>' +
+        l +
+        "</span></div>",
     ).join("") +
     "</div>"
   );
@@ -657,16 +671,27 @@ function bloqueCuenta(ms) {
 function barraPiezas(d) {
   const { total, quedan } = piezasDrop(d);
   if (!total) return "";
-  const txt = quedan === 0 ? "Drop agotado" : "Quedan " + quedan + " de " + total + " piezas";
+  const txt =
+    quedan === 0
+      ? "Drop agotado"
+      : "Quedan " + quedan + " de " + total + " piezas";
   return (
-    '<div class="piezas"><div class="piezas-txt"><strong>' + txt + "</strong></div>" +
-    '<div class="piezas-barra"><i style="width:' + Math.round((quedan / total) * 100) + '%"></i></div></div>'
+    '<div class="piezas"><div class="piezas-txt"><strong>' +
+    txt +
+    "</strong></div>" +
+    '<div class="piezas-barra"><i style="width:' +
+    Math.round((quedan / total) * 100) +
+    '%"></i></div></div>'
   );
 }
 
 function ctaPildora(href, texto) {
   return (
-    '<a class="cta-pill" href="' + href + '"><span>' + texto + "</span>" +
+    '<a class="cta-pill" href="' +
+    href +
+    '"><span>' +
+    texto +
+    "</span>" +
     '<i class="cta-icon" aria-hidden="true">↗</i></a>'
   );
 }
@@ -675,7 +700,11 @@ function tarjetaDrop(d, grande) {
   const e = estadoDrop(d);
   const ap = momentoDrop(d.apertura);
   const ci = momentoDrop(d.cierre);
-  let etiqueta, cuenta = "", linea = "", extra = "", clase = "drop-card";
+  let etiqueta,
+    cuenta = "",
+    linea = "",
+    extra = "",
+    clase = "drop-card";
   if (e === "activo") {
     etiqueta = '<span class="drop-dot"></span>' + d.nombre + " · ABIERTO";
     if (ci !== null) {
@@ -685,17 +714,24 @@ function tarjetaDrop(d, grande) {
     extra = ctaPildora("catalogo.html", "Ver piezas del " + d.nombre);
     clase += " es-activo";
   } else if (e === "proximo") {
-    etiqueta = d.nombre + " · " + fechaLarga(ap).toUpperCase() + " · " + horaMadrid(ap);
+    etiqueta =
+      d.nombre + " · " + fechaLarga(ap).toUpperCase() + " · " + horaMadrid(ap);
     cuenta = bloqueCuenta(ap);
     linea = "Sale " + cuando(ap);
-    extra = '<button type="button" class="btn-ghost" data-cal="' + d.id + '">Añadir a mi calendario</button>';
+    extra =
+      '<button type="button" class="btn-ghost" data-cal="' +
+      d.id +
+      '">Añadir a mi calendario</button>';
     clase += " es-proximo";
   } else {
     const { total } = piezasDrop(d);
     etiqueta = d.nombre + " · HISTÓRICO";
     linea =
-      total + " piezas traídas" +
-      (ci !== null ? " · cerrado el " + fechaLarga(ci) + " a las " + horaMadrid(ci) : "");
+      total +
+      " piezas traídas" +
+      (ci !== null
+        ? " · cerrado el " + fechaLarga(ci) + " a las " + horaMadrid(ci)
+        : "");
     extra = ctaPildora("catalogo.html?vista=archivo", "Ver el archivo");
     clase += " es-archivo";
   }
@@ -706,11 +742,20 @@ function tarjetaDrop(d, grande) {
       : "";
   if (aviso) clase += " es-aviso";
   return (
-    '<div class="drop-shell ' + (e === "archivado" ? "archivo" : e) + '">' +
-    '<article class="' + clase + '">' + aviso +
-    '<div class="drop-eyebrow">' + etiqueta + "</div>" +
-    cuenta + (linea ? '<p class="drop-linea">' + linea + "</p>" : "") +
-    (e === "archivado" ? "" : barraPiezas(d)) + extra +
+    '<div class="drop-shell ' +
+    (e === "archivado" ? "archivo" : e) +
+    '">' +
+    '<article class="' +
+    clase +
+    '">' +
+    aviso +
+    '<div class="drop-eyebrow">' +
+    etiqueta +
+    "</div>" +
+    cuenta +
+    (linea ? '<p class="drop-linea">' + linea + "</p>" : "") +
+    (e === "archivado" ? "" : barraPiezas(d)) +
+    extra +
     "</article></div>"
   );
 }
@@ -720,22 +765,38 @@ function franjaDrop(d) {
   const ap = momentoDrop(d.apertura);
   const ci = momentoDrop(d.cierre);
   const { total, quedan } = piezasDrop(d);
-  const piezas = total ? '<span class="franja-piezas">' + quedan + "/" + total + " piezas</span>" : "";
+  const piezas = total
+    ? '<span class="franja-piezas">' + quedan + "/" + total + " piezas</span>"
+    : "";
   const cuenta = (ms, verbo) =>
     "<span>" + verbo + ' <b data-cuenta-txt="' + ms + '">--</b></span>';
-  let punto = '<span class="drop-dot"></span>', texto;
+  let punto = '<span class="drop-dot"></span>',
+    texto;
   if (e === "activo") {
-    texto = "<strong>" + d.nombre + " abierto</strong>" + (ci !== null ? cuenta(ci, "cierra en") : "");
+    texto =
+      "<strong>" +
+      d.nombre +
+      " abierto</strong>" +
+      (ci !== null ? cuenta(ci, "cierra en") : "");
   } else if (e === "proximo") {
     punto = '<span class="franja-punto"></span>';
     texto = "<strong>" + d.nombre + "</strong>" + cuenta(ap, "sale en");
   } else {
     punto = '<span class="franja-punto"></span>';
     texto =
-      "<strong>" + d.nombre + "</strong><span>cerrado el " +
-      (ci !== null ? fechaLarga(ci) : "") + "</span>";
+      "<strong>" +
+      d.nombre +
+      "</strong><span>cerrado el " +
+      (ci !== null ? fechaLarga(ci) : "") +
+      "</span>";
   }
-  return '<div class="drop-franja">' + punto + texto + (e === "archivado" ? "" : piezas) + "</div>";
+  return (
+    '<div class="drop-franja">' +
+    punto +
+    texto +
+    (e === "archivado" ? "" : piezas) +
+    "</div>"
+  );
 }
 
 function dropPrincipal() {
@@ -749,9 +810,9 @@ function renderDropHero() {
   const cont = document.getElementById("drop-modulo");
   if (!cont) return;
   const vivos = DROPS.filter((d) => estadoDrop(d) !== "archivado");
-  const archivados = DROPS
-    .filter((d) => estadoDrop(d) === "archivado")
-    .sort((a, b) => b.id - a.id);
+  const archivados = DROPS.filter((d) => estadoDrop(d) === "archivado").sort(
+    (a, b) => b.id - a.id,
+  );
   const html = vivos.length
     ? vivos.map((d, i) => tarjetaDrop(d, i === 0)).join("")
     : '<article class="drop-card es-archivo grande"><div class="drop-eyebrow">SIN DROP ABIERTO</div>' +
@@ -782,8 +843,13 @@ function pintarCuentas() {
   if (!d) return;
   const activo = estadoDrop(d) === "activo";
   const objetivo = momentoDrop(activo ? d.cierre : d.apertura);
-  const txt = d.nombre.toUpperCase() + (activo ? " CIERRA EN " : " SALE EN ") + fmtCuenta(objetivo - t);
-  document.querySelectorAll(".ticker-drop").forEach((el) => (el.textContent = txt));
+  const txt =
+    d.nombre.toUpperCase() +
+    (activo ? " CIERRA EN " : " SALE EN ") +
+    fmtCuenta(objetivo - t);
+  document
+    .querySelectorAll(".ticker-drop")
+    .forEach((el) => (el.textContent = txt));
 }
 
 // El primer elemento del ticker es la cuenta atrás del drop (en cada mitad del bucle)
@@ -809,19 +875,36 @@ function initTickerDrop() {
 function descargarCalendario(d) {
   const ini = momentoDrop(d.apertura);
   if (ini === null) return;
-  const f = (ms) => new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const f = (ms) =>
+    new Date(ms)
+      .toISOString()
+      .replace(/[-:]/g, "")
+      .replace(/\.\d{3}/, "");
   const txt = [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//IMPERIOWATCH//Drops//ES",
-    "BEGIN:VEVENT", "UID:drop-" + d.id + "@imperiowatch",
-    "DTSTAMP:" + f(ahora()), "DTSTART:" + f(ini), "DTEND:" + f(ini + 3600000),
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//IMPERIOWATCH//Drops//ES",
+    "BEGIN:VEVENT",
+    "UID:drop-" + d.id + "@imperiowatch",
+    "DTSTAMP:" + f(ahora()),
+    "DTSTART:" + f(ini),
+    "DTEND:" + f(ini + 3600000),
     "SUMMARY:" + d.nombre + " · IMPERIOWATCH",
-    "DESCRIPTION:Sale el " + d.nombre + " de IMPERIOWATCH. Pedidos por Instagram.",
-    "BEGIN:VALARM", "TRIGGER:-PT15M", "ACTION:DISPLAY",
-    "DESCRIPTION:" + d.nombre + " sale en 15 minutos", "END:VALARM",
-    "END:VEVENT", "END:VCALENDAR",
+    "DESCRIPTION:Sale el " +
+      d.nombre +
+      " de IMPERIOWATCH. Pedidos por Instagram.",
+    "BEGIN:VALARM",
+    "TRIGGER:-PT15M",
+    "ACTION:DISPLAY",
+    "DESCRIPTION:" + d.nombre + " sale en 15 minutos",
+    "END:VALARM",
+    "END:VEVENT",
+    "END:VCALENDAR",
   ].join("\r\n");
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" }));
+  a.href = URL.createObjectURL(
+    new Blob([txt], { type: "text/calendar;charset=utf-8" }),
+  );
   a.download = "imperiowatch-drop-" + d.id + ".ics";
   document.body.appendChild(a);
   a.click();
@@ -835,7 +918,6 @@ document.addEventListener("click", (e) => {
 
 // Recarga la página cuando un drop abre o cierra mientras está abierta
 function vigilarDrops() {
-  if (document.getElementById("pedido-form")) return; // no se pierde un formulario a medias
   const firma = () => DROPS.map((d) => estadoDrop(d)).join();
   const inicial = firma();
   const comprobar = () => {
@@ -843,9 +925,10 @@ function vigilarDrops() {
   };
   const armar = () => {
     const t = ahora();
-    const futuros = DROPS.flatMap((d) => [momentoDrop(d.apertura), momentoDrop(d.cierre)]).filter(
-      (m) => m !== null && m > t,
-    );
+    const futuros = DROPS.flatMap((d) => [
+      momentoDrop(d.apertura),
+      momentoDrop(d.cierre),
+    ]).filter((m) => m !== null && m > t);
     if (!futuros.length) return;
     const falta = Math.min(...futuros) - t;
     if (falta > 2147483647) return;

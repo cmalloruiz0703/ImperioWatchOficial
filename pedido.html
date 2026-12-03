@@ -2,7 +2,10 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
     <title>Datos de envío — IMPERIOWATCH</title>
     <meta
       name="description"
@@ -71,10 +74,10 @@
     <main class="order-page">
       <div class="order-head reveal">
         <span class="eyebrow"><span class="dot"></span>ÚLTIMO PASO</span>
-        <h1>Datos de envío</h1>
+        <h1>Pide por Instagram</h1>
         <p>
-          Completa tus datos y prepararemos un mensaje con toda la información
-          para enviarlo directamente por Instagram.
+          Cerramos tu pedido por nuestro chat. Te pediremos allí los datos de
+          envío.
         </p>
       </div>
 
@@ -89,90 +92,21 @@
         </section>
 
         <section class="order-card reveal">
-          <form id="pedido-form" class="order-form" novalidate>
-            <div class="form-grid">
-              <label
-                >Nombre *<input
-                  name="nombre"
-                  autocomplete="given-name"
-                  required
-              /></label>
-              <label
-                >Apellidos *<input
-                  name="apellidos"
-                  autocomplete="family-name"
-                  required
-              /></label>
-              <label class="full"
-                >Teléfono *<input
-                  name="telefono"
-                  type="tel"
-                  autocomplete="tel"
-                  required
-              /></label>
-              <label class="full"
-                >Dirección *<input
-                  name="direccion"
-                  autocomplete="street-address"
-                  required
-              /></label>
-              <label
-                >Número *<input
-                  name="numero"
-                  autocomplete="address-line2"
-                  required
-              /></label>
-              <label
-                >Piso / Puerta<input name="piso" autocomplete="address-line2"
-              /></label>
-              <label
-                >Código postal *<input
-                  name="cp"
-                  inputmode="numeric"
-                  autocomplete="postal-code"
-                  required
-              /></label>
-              <label
-                >Localidad *<input
-                  name="localidad"
-                  autocomplete="address-level2"
-                  required
-              /></label>
-              <label
-                >Provincia *<input
-                  name="provincia"
-                  autocomplete="address-level1"
-                  required
-              /></label>
-            </div>
-            <label class="check-line"
-              ><input type="checkbox" name="privacidad" required />
-              <span
-                >He revisado mis datos y acepto que se utilicen para gestionar
-                este pedido.</span
-              ></label
-            >
-            <p class="form-error" id="form-error" aria-live="polite"></p>
-            <button class="btn instagram-btn" type="submit">
-              Continuar a Instagram <span>↗</span>
-            </button>
-            <a class="btn outline" href="catalogo.html">← Volver al catálogo</a>
-            <p class="form-help">
-              Al continuar, se copiará automáticamente el mensaje del pedido
-              para que puedas pegarlo en nuestro chat de Instagram.
+          <div id="pedido-accion" class="order-success">
+            <span class="eyebrow">PEDIDO POR INSTAGRAM</span>
+            <h2>Cierra tu pedido en el chat.</h2>
+            <p id="success-text">
+              Pulsa el botón: copiamos un mensaje con tu producto y se abre
+              nuestro Instagram. Pégalo en el chat y te pedimos allí los datos
+              de envío. Pago contra reembolso.
             </p>
-          </form>
-          <div id="order-success" class="order-success" hidden>
-            <div class="success-icon">✓</div>
-            <span class="eyebrow">PEDIDO PREPARADO</span>
-            <h2>Ya casi está.</h2>
-            <p id="success-text"></p>
             <button class="btn instagram-btn" id="open-instagram" type="button">
-              Abrir Instagram <span>↗</span>
+              Copiar mensaje y abrir Instagram <span>↗</span>
             </button>
             <button class="btn outline" id="copy-again" type="button">
               Copiar mensaje otra vez
             </button>
+            <a class="btn outline" href="catalogo.html">← Volver al catálogo</a>
           </div>
         </section>
       </div>
