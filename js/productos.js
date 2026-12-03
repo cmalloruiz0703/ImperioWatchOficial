@@ -6,7 +6,7 @@
 // (el campo "tallas" se usa como opciones: color, correa, talla, etc.)
 //
 // ESTADO DE CADA PRODUCTO
-//   estado: "disponible"  → se puede pedir con normalidad
+//   estado: "agotado"  → se puede pedir con normalidad
 //   estado: "agotado"     → se muestra con la etiqueta "Agotado" y no se puede pedir
 // Para cambiarlo, edita ese valor en el producto y sube el cambio.
 //
@@ -519,7 +519,7 @@ const PRODUCTOS = [
     nombre: "AP Royal Oak Cronógrafo Acero con Esfera Azul Celeste",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/ApPlateadoEferaCeleste.png",
     descripcion:
@@ -530,7 +530,7 @@ const PRODUCTOS = [
     id: "d2-reloj-time-is-money",
     nombre: "Reloj Time Is Money con Correa Negra",
     categoria: "Relojes",
-    precio: 34.99,
+    precio: 24.99,
     estado: "disponible",
     drop: 2,
     imagen: "assets/productos/timeismoney-Photoroom.png",
@@ -544,7 +544,7 @@ const PRODUCTOS = [
       "Om x Sw Bioceramic MoonSwatch Mission to the Moonphase (Snoopy White)",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/OmegaBlanco.png",
     descripcion:
@@ -568,7 +568,7 @@ const PRODUCTOS = [
     nombre: "Rlx GMT-Master II Batman con Correa de Goma Negra",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/batman-Photoroom.png",
     descripcion:
@@ -580,7 +580,7 @@ const PRODUCTOS = [
     nombre: "Rlx GMT-Master II Coke",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/coke-Photoroom.png",
     descripcion:
@@ -604,7 +604,7 @@ const PRODUCTOS = [
     nombre: "Rlx Daytona Esfera Azul Hielo con Bisel Marrón",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/pandaazul-Photoroom.png",
     descripcion:
@@ -640,7 +640,7 @@ const PRODUCTOS = [
     nombre: "Rlx Submariner Acero con Bisel Azul",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/submarine-Photoroom.png",
     descripcion:
@@ -652,7 +652,7 @@ const PRODUCTOS = [
     nombre: "Rlx Yacht-Master 42 Acero con Correa de Goma Negra",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/yatch42-Photoroom.png",
     descripcion:
@@ -688,7 +688,7 @@ const PRODUCTOS = [
     nombre: "RM Cerámica Azul Celeste Esqueletizado con Correa Azul",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/rmazulcielo-Photoroom.png",
     descripcion:
@@ -700,7 +700,7 @@ const PRODUCTOS = [
     nombre: "RM Cerámica Blanca Esqueletizado con Correa Azul",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/rmcorreazulesferablanca.png",
     descripcion:
@@ -712,7 +712,7 @@ const PRODUCTOS = [
     nombre: "RM Cerámica Blanca Esqueletizado con Correa Blanca",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "agotado",
+    estado: "disponible",
     drop: 2,
     imagen: "assets/productos/rmblanco-Photoroom.png",
     descripcion:
@@ -827,7 +827,7 @@ function getCategorias() {
   return [...new Set(PRODUCTOS.map((p) => p.categoria))];
 }
 
-const ESTADOS = ["disponible", "agotado"];
+const ESTADOS = ["agotado", "agotado"];
 
 function getDrop(id) {
   return DROPS.find((d) => d.id === id);
@@ -930,16 +930,16 @@ function estadoDrop(d) {
   return "activo";
 }
 
-// "disponible" | "agotado" | "cerrado" | "proximo"
+// "agotado" | "agotado" | "cerrado" | "proximo"
 function estadoDe(p) {
   const ed = estadoDrop(getDrop(p.drop));
   if (ed === "proximo") return "proximo";
   if (p.estado === "agotado") return "agotado";
-  return ed === "archivado" ? "cerrado" : "disponible";
+  return ed === "archivado" ? "cerrado" : "agotado";
 }
 
 function puedeComprarse(p) {
-  return !!p && estadoDe(p) === "disponible";
+  return !!p && estadoDe(p) === "agotado";
 }
 
 function fechaLarga(ms) {
@@ -1028,7 +1028,7 @@ function avisoNoDisponible(p) {
         p.id,
         "→",
         p.estado,
-        '(usa "disponible" o "agotado")',
+        '(usa "agotado" o "agotado")',
       );
     if (!getDrop(p.drop))
       console.warn(
