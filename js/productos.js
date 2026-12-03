@@ -6,7 +6,7 @@
 // (el campo "tallas" se usa como opciones: color, correa, talla, etc.)
 //
 // ESTADO DE CADA PRODUCTO
-//   estado: "agotado"  → se puede pedir con normalidad
+//   estado: "disponible"  → se puede pedir con normalidad
 //   estado: "agotado"     → se muestra con la etiqueta "Agotado" y no se puede pedir
 // Para cambiarlo, edita ese valor en el producto y sube el cambio.
 //
@@ -827,7 +827,7 @@ function getCategorias() {
   return [...new Set(PRODUCTOS.map((p) => p.categoria))];
 }
 
-const ESTADOS = ["agotado", "agotado"];
+const ESTADOS = ["disponible", "agotado"];
 
 function getDrop(id) {
   return DROPS.find((d) => d.id === id);
@@ -930,16 +930,16 @@ function estadoDrop(d) {
   return "activo";
 }
 
-// "agotado" | "agotado" | "cerrado" | "proximo"
+// "disponible" | "agotado" | "cerrado" | "proximo"
 function estadoDe(p) {
   const ed = estadoDrop(getDrop(p.drop));
   if (ed === "proximo") return "proximo";
   if (p.estado === "agotado") return "agotado";
-  return ed === "archivado" ? "cerrado" : "agotado";
+  return ed === "archivado" ? "cerrado" : "disponible";
 }
 
 function puedeComprarse(p) {
-  return !!p && estadoDe(p) === "agotado";
+  return !!p && estadoDe(p) === "disponible";
 }
 
 function fechaLarga(ms) {
@@ -1028,7 +1028,7 @@ function avisoNoDisponible(p) {
         p.id,
         "→",
         p.estado,
-        '(usa "agotado" o "agotado")',
+        '(usa "disponible" o "agotado")',
       );
     if (!getDrop(p.drop))
       console.warn(
