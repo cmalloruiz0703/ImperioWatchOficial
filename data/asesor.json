@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T08:41:38.675Z",
+ "generado": "2026-12-11T15:48:01.096Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1098,6 +1098,50 @@
    "imagen": "assets/productos/zombieautomatico.jpeg",
    "descripcion": "Reloj con esfera negra, bisel cerámico marrón y negro con detalles dorados y brazalete Jubilee bicolor. Incluye packaging completo.",
    "tags": {}
+  },
+  {
+   "id": "time-is-money-d3",
+   "nombre": "Reloj Time Is Money con Correa Negra",
+   "categoria": "Relojes",
+   "precio": 24.99,
+   "estado": "agotado",
+   "drop": 3,
+   "imagen": "assets/productos/timemoy.jpeg",
+   "descripcion": "Caja rectangular plateada, esfera blanca con números romanos y texto «Time Is Money» en rojo. Correa negra.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Time Is Money",
+    "estilo": [
+     "llamativo"
+    ],
+    "color": [
+     "blanco",
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "yacht-master-correa-negra-d3",
+   "nombre": "Rlx Yacht-Master con Correa Negra",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "agotado",
+   "drop": 3,
+   "imagen": "assets/productos/yach.jpeg",
+   "descripcion": "Esfera negra con índices claros, fecha con lupa a las tres y bisel oscuro con números en relieve. Caja plateada y correa negra.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "deportivo",
+     "discreto"
+    ],
+    "color": [
+     "negro",
+     "plateado"
+    ]
+   }
   },
   {
    "id": "land-dweller-azul-marino-d3",

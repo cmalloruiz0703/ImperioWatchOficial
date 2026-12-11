@@ -234,6 +234,18 @@ const ASESOR_TAGS = {
 
 // Etiquetas del Drop 3 para las recomendaciones del asesor
 Object.assign(ASESOR_TAGS, {
+  "time-is-money-d3": {
+    tipo: "reloj",
+    marca: "Time Is Money",
+    estilo: ["llamativo"],
+    color: ["blanco", "negro", "plateado"],
+  },
+  "yacht-master-correa-negra-d3": {
+    tipo: "reloj",
+    marca: "Rlx",
+    estilo: ["deportivo", "discreto"],
+    color: ["negro", "plateado"],
+  },
   "land-dweller-azul-marino-d3": {
     tipo: "reloj",
     marca: "Rlx",
