@@ -846,7 +846,7 @@ const productosDrop3 = [
     nombre: "Rlx Yacht-Master con Correa Negra",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/yach.jpeg",
     descripcion:
@@ -990,7 +990,7 @@ const productosDrop3 = [
     nombre: "Tissot PRX Verde",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/tissot.jpeg",
     descripcion:
