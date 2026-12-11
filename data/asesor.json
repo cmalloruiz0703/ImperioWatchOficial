@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T18:08:40.679Z",
+ "generado": "2026-12-11T21:21:21.124Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1282,7 +1282,7 @@
    "precio": 49.99,
    "estado": "disponible",
    "drop": 3,
-   "imagen": "assets/productos/rlx-azulclarito.jpeg",
+   "imagen": "assets/productos/rlx-azulclarito.jpeg?v=2",
    "descripcion": "Esfera azul claro con motivo de panal, índices plateados y fecha a las tres.",
    "tags": {
     "tipo": "reloj",
