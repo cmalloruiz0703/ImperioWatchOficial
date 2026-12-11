@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T17:29:29.256Z",
+ "generado": "2026-12-11T18:08:40.679Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1126,7 +1126,7 @@
    "nombre": "Rlx Yacht-Master con Correa Negra",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/yach.jpeg",
    "descripcion": "Esfera negra con índices claros, fecha con lupa a las tres y bisel oscuro con números en relieve. Caja plateada y correa negra.",
@@ -1389,7 +1389,7 @@
    "nombre": "Tissot PRX Verde",
    "categoria": "Relojes",
    "precio": 59.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/tissot.jpeg",
    "descripcion": "Esfera verde con textura de cuadrícula y brazalete integrado de acabado plateado.",
