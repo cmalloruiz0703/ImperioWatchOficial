@@ -20,7 +20,7 @@ const DROPS = [
     id: 2,
     nombre: "Drop 2",
     apertura: "2026-11-20T19:00",
-    cierre: "2026-12-11T19:00",
+    cierre: "2026-12-11T18:00",
   },
 ];
 
@@ -826,7 +826,7 @@ const PRODUCTOS = [
 
 // DROP 3
 
-const APERTURA_DROP_3 = "2026-12-11T19:00";
+const APERTURA_DROP_3 = "2026-12-11T18:00";
 
 const productosDrop3 = [
   {
