@@ -16,7 +16,12 @@
 // ================================================
 const DROPS = [
   { id: 1, nombre: "Drop 1", cierre: "2026-11-20T19:00" },
-  { id: 2, nombre: "Drop 2", apertura: "2026-11-20T19:00", cierre: "2026-12-11T019:00" },
+  {
+    id: 2,
+    nombre: "Drop 2",
+    apertura: "2026-11-20T19:00",
+    cierre: "2026-12-11T019:00",
+  },
 ];
 
 const PRODUCTOS = [
@@ -824,6 +829,30 @@ const PRODUCTOS = [
 const APERTURA_DROP_3 = "2026-12-11T19:00";
 
 const productosDrop3 = [
+  {
+    id: "time-is-money-d3",
+    nombre: "Reloj Time Is Money con Correa Negra",
+    categoria: "Relojes",
+    precio: 24.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/timemoy.jpeg",
+    descripcion:
+      "Caja rectangular plateada, esfera blanca con números romanos y texto «Time Is Money» en rojo. Correa negra.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "yacht-master-correa-negra-d3",
+    nombre: "Rlx Yacht-Master con Correa Negra",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/yach.jpeg",
+    descripcion:
+      "Esfera negra con índices claros, fecha con lupa a las tres y bisel oscuro con números en relieve. Caja plateada y correa negra.",
+    tallas: ["Talla única"],
+  },
   {
     id: "land-dweller-azul-marino-d3",
     nombre: "Rlx Land-Dweller Azul Marino",
