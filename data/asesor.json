@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T16:00:40.910Z",
+ "generado": "2026-12-11T16:29:40.503Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1388,7 +1388,7 @@
    "id": "tissot-prx-verde-d3",
    "nombre": "Tissot PRX Verde",
    "categoria": "Relojes",
-   "precio": 49.99,
+   "precio": 59.99,
    "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/tissot.jpeg",
