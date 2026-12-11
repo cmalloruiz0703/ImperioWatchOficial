@@ -989,7 +989,7 @@ const productosDrop3 = [
     id: "tissot-prx-verde-d3",
     nombre: "Tissot PRX Verde",
     categoria: "Relojes",
-    precio: 49.99,
+    precio: 59.99,
     estado: "disponible",
     drop: 3,
     imagen: "assets/productos/tissot.jpeg",
