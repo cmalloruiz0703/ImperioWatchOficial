@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T22:46:08.480Z",
+ "generado": "2026-12-11T08:37:04.491Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -840,7 +840,7 @@
    "nombre": "Reloj Time Is Money con Correa Negra",
    "categoria": "Relojes",
    "precio": 24.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 2,
    "imagen": "assets/productos/timeismoney-Photoroom.png",
    "descripcion": "Reloj de caja cuadrada en acero con esfera blanca, numeración romana, mensaje Time Is Money en rojo y correa de goma negra.",
@@ -1005,7 +1005,7 @@
    "nombre": "RM Cerámica Blanca Esqueletizado con Correa Blanca",
    "categoria": "Relojes",
    "precio": 59.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 2,
    "imagen": "assets/productos/rmblanco-Photoroom.png",
    "descripcion": "Reloj deportivo con caja de cerámica blanca, mecanismo esqueletizado visible y correa de goma blanca.",
@@ -1098,6 +1098,381 @@
    "imagen": "assets/productos/zombieautomatico.jpeg",
    "descripcion": "Reloj con esfera negra, bisel cerámico marrón y negro con detalles dorados y brazalete Jubilee bicolor. Incluye packaging completo.",
    "tags": {}
+  },
+  {
+   "id": "land-dweller-azul-marino-d3",
+   "nombre": "Rlx Land-Dweller Azul Marino",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-azulmarino.jpeg",
+   "descripcion": "Esfera azul marino con motivo de panal, bisel estriado y brazalete plateado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "elegante",
+     "discreto"
+    ],
+    "color": [
+     "azul",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "land-dweller-negro-d3",
+   "nombre": "Rlx Land-Dweller Negro",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-negro.jpeg",
+   "descripcion": "Esfera negra con motivo de panal, números 6 y 9 y fecha a las tres.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "elegante",
+     "discreto"
+    ],
+    "color": [
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "sky-dweller-azul-d3",
+   "nombre": "Rlx Sky-Dweller Azul",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-sky-azul.jpeg",
+   "descripcion": "Esfera azul con disco de 24 horas, bisel estriado y brazalete plateado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "elegante",
+     "deportivo"
+    ],
+    "color": [
+     "azul",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "daytona-negro-d3",
+   "nombre": "Rlx Daytona Negro",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/WhatsApp Image 2026-12-09 at 20.28.45.jpeg",
+   "descripcion": "Esfera negra con tres subesferas de aros claros y bisel con escala taquimétrica.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "deportivo"
+    ],
+    "color": [
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "daytona-panda-d3",
+   "nombre": "Rlx Daytona Panda",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/WhatsApp Image 2026-12-09 at 20.28.47.jpeg",
+   "descripcion": "Esfera blanca con tres subesferas de aros negros y brazalete plateado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "deportivo",
+     "elegante"
+    ],
+    "color": [
+     "blanco",
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "land-dweller-blanco-d3",
+   "nombre": "Rlx Land-Dweller Blanco",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-blanco.jpeg",
+   "descripcion": "Esfera blanca con motivo de panal y bisel estriado de acabado plateado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "elegante",
+     "discreto"
+    ],
+    "color": [
+     "blanco",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "land-dweller-azul-claro-d3",
+   "nombre": "Rlx Land-Dweller Azul Claro",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-azulclarito.jpeg",
+   "descripcion": "Esfera azul claro con motivo de panal, índices plateados y fecha a las tres.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "elegante"
+    ],
+    "color": [
+     "azul",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "submariner-verde-d3",
+   "nombre": "Rlx Submariner Verde",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-submarine-verde.jpeg",
+   "descripcion": "Esfera y bisel verdes con índices claros y brazalete plateado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "deportivo",
+     "llamativo"
+    ],
+    "color": [
+     "verde",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "sky-dweller-negro-d3",
+   "nombre": "Rlx Sky-Dweller Negro",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-sky-negro.jpeg",
+   "descripcion": "Esfera negra con disco de 24 horas, detalle rojo a las doce y bisel estriado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "elegante",
+     "discreto"
+    ],
+    "color": [
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "patek-nautilus-dorado-d3",
+   "nombre": "Ptk Phil Nautilus Dorado y Azul",
+   "categoria": "Relojes",
+   "precio": 59.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/patek.jpeg",
+   "descripcion": "Caja y brazalete de acabado dorado con esfera azul de líneas horizontales.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Patek Philippe",
+    "estilo": [
+     "elegante",
+     "llamativo"
+    ],
+    "color": [
+     "dorado",
+     "azul"
+    ]
+   }
+  },
+  {
+   "id": "submariner-negro-d3",
+   "nombre": "Rlx Submariner Negro",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-submarine-negro.jpeg",
+   "descripcion": "Esfera y bisel negros con índices claros, ventana de fecha y brazalete plateado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "deportivo",
+     "discreto"
+    ],
+    "color": [
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "tissot-prx-verde-d3",
+   "nombre": "Tissot PRX Verde",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/tissot.jpeg",
+   "descripcion": "Esfera verde con textura de cuadrícula y brazalete integrado de acabado plateado.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Tissot",
+    "estilo": [
+     "elegante",
+     "deportivo"
+    ],
+    "color": [
+     "verde",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "submariner-azul-dorado-d3",
+   "nombre": "Rlx Submariner Azul y Dorado",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rlx-submarine-azul-dorado.jpeg",
+   "descripcion": "Esfera y bisel azules con detalles dorados y brazalete bicolor.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Rlx",
+    "estilo": [
+     "deportivo",
+     "llamativo"
+    ],
+    "color": [
+     "azul",
+     "dorado",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "cartier-santos-correa-negra-d3",
+   "nombre": "Crtr Santos con Correa Negra",
+   "categoria": "Relojes",
+   "precio": 49.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/cartier-cuero.jpeg",
+   "descripcion": "Caja cuadrada de acabado plateado, esfera clara con números romanos y agujas azules.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "Crtr",
+    "estilo": [
+     "elegante",
+     "discreto"
+    ],
+    "color": [
+     "blanco",
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "ap-royal-oak-negro-d3",
+   "nombre": "AP Royal Oak Negro",
+   "categoria": "Relojes",
+   "precio": 59.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/ap-negro.jpeg",
+   "descripcion": "Esfera negra con fecha a las tres y bisel octogonal plateado con ocho tornillos visibles.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "AP",
+    "estilo": [
+     "elegante",
+     "deportivo"
+    ],
+    "color": [
+     "negro",
+     "plateado"
+    ]
+   }
+  },
+  {
+   "id": "rm-correa-negra-d3",
+   "nombre": "RM con Correa Negra",
+   "categoria": "Relojes",
+   "precio": 59.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rm-negro.jpeg",
+   "descripcion": "Caja de acabado gris con tornillos visibles, esfera con detalles de color y correa negra.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "RM",
+    "estilo": [
+     "deportivo",
+     "llamativo"
+    ],
+    "color": [
+     "negro",
+     "colorido"
+    ]
+   }
+  },
+  {
+   "id": "rm-correa-azul-marino-d3",
+   "nombre": "RM con Correa Azul Marino",
+   "categoria": "Relojes",
+   "precio": 59.99,
+   "estado": "disponible",
+   "drop": 3,
+   "imagen": "assets/productos/rm-azul-marino.jpeg",
+   "descripcion": "Correa azul marino y caja de acabado gris con tornillos visibles y detalles de color en la esfera.",
+   "tags": {
+    "tipo": "reloj",
+    "marca": "RM",
+    "estilo": [
+     "deportivo",
+     "llamativo"
+    ],
+    "color": [
+     "azul",
+     "colorido"
+    ]
+   }
   }
  ]
 }

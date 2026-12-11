@@ -16,7 +16,7 @@
 // ================================================
 const DROPS = [
   { id: 1, nombre: "Drop 1", cierre: "2026-11-20T19:00" },
-  { id: 2, nombre: "Drop 2", cierre: "2026-12-11T19:00" },
+  { id: 2, nombre: "Drop 2", apertura: "2026-11-20T19:00", cierre: "2026-12-11T019:00" },
 ];
 
 const PRODUCTOS = [
@@ -934,7 +934,7 @@ const productosDrop3 = [
   },
   {
     id: "patek-nautilus-dorado-d3",
-    nombre: "Patek Philippe Nautilus Dorado y Azul",
+    nombre: "Ptk Phil Nautilus Dorado y Azul",
     categoria: "Relojes",
     precio: 59.99,
     estado: "disponible",
