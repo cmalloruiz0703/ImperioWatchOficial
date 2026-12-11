@@ -16,7 +16,7 @@
 // ================================================
 const DROPS = [
   { id: 1, nombre: "Drop 1", cierre: "2026-11-20T19:00" },
-  { id: 2, nombre: "Drop 2", apertura: "2026-11-20T19:00" },
+  { id: 2, nombre: "Drop 2", cierre: "2026-12-11T19:00" },
 ];
 
 const PRODUCTOS = [
@@ -531,7 +531,7 @@ const PRODUCTOS = [
     nombre: "Reloj Time Is Money con Correa Negra",
     categoria: "Relojes",
     precio: 24.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/timeismoney-Photoroom.png",
     descripcion:
@@ -712,7 +712,7 @@ const PRODUCTOS = [
     nombre: "RM Cerámica Blanca Esqueletizado con Correa Blanca",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 2,
     imagen: "assets/productos/rmblanco-Photoroom.png",
     descripcion:
@@ -818,6 +818,228 @@ const PRODUCTOS = [
     tallas: ["Talla única"],
   },
 ];
+
+// DROP 3
+
+const APERTURA_DROP_3 = "2026-12-11T19:00";
+
+const productosDrop3 = [
+  {
+    id: "land-dweller-azul-marino-d3",
+    nombre: "Rlx Land-Dweller Azul Marino",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-azulmarino.jpeg",
+    descripcion:
+      "Esfera azul marino con motivo de panal, bisel estriado y brazalete plateado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "land-dweller-negro-d3",
+    nombre: "Rlx Land-Dweller Negro",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-negro.jpeg",
+    descripcion:
+      "Esfera negra con motivo de panal, números 6 y 9 y fecha a las tres.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "sky-dweller-azul-d3",
+    nombre: "Rlx Sky-Dweller Azul",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-sky-azul.jpeg",
+    descripcion:
+      "Esfera azul con disco de 24 horas, bisel estriado y brazalete plateado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "daytona-negro-d3",
+    nombre: "Rlx Daytona Negro",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/WhatsApp Image 2026-12-09 at 20.28.45.jpeg",
+    descripcion:
+      "Esfera negra con tres subesferas de aros claros y bisel con escala taquimétrica.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "daytona-panda-d3",
+    nombre: "Rlx Daytona Panda",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/WhatsApp Image 2026-12-09 at 20.28.47.jpeg",
+    descripcion:
+      "Esfera blanca con tres subesferas de aros negros y brazalete plateado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "land-dweller-blanco-d3",
+    nombre: "Rlx Land-Dweller Blanco",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-blanco.jpeg",
+    descripcion:
+      "Esfera blanca con motivo de panal y bisel estriado de acabado plateado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "land-dweller-azul-claro-d3",
+    nombre: "Rlx Land-Dweller Azul Claro",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-azulclarito.jpeg",
+    descripcion:
+      "Esfera azul claro con motivo de panal, índices plateados y fecha a las tres.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "submariner-verde-d3",
+    nombre: "Rlx Submariner Verde",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-submarine-verde.jpeg",
+    descripcion:
+      "Esfera y bisel verdes con índices claros y brazalete plateado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "sky-dweller-negro-d3",
+    nombre: "Rlx Sky-Dweller Negro",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-sky-negro.jpeg",
+    descripcion:
+      "Esfera negra con disco de 24 horas, detalle rojo a las doce y bisel estriado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "patek-nautilus-dorado-d3",
+    nombre: "Patek Philippe Nautilus Dorado y Azul",
+    categoria: "Relojes",
+    precio: 59.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/patek.jpeg",
+    descripcion:
+      "Caja y brazalete de acabado dorado con esfera azul de líneas horizontales.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "submariner-negro-d3",
+    nombre: "Rlx Submariner Negro",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-submarine-negro.jpeg",
+    descripcion:
+      "Esfera y bisel negros con índices claros, ventana de fecha y brazalete plateado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "tissot-prx-verde-d3",
+    nombre: "Tissot PRX Verde",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/tissot.jpeg",
+    descripcion:
+      "Esfera verde con textura de cuadrícula y brazalete integrado de acabado plateado.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "submariner-azul-dorado-d3",
+    nombre: "Rlx Submariner Azul y Dorado",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rlx-submarine-azul-dorado.jpeg",
+    descripcion:
+      "Esfera y bisel azules con detalles dorados y brazalete bicolor.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "cartier-santos-correa-negra-d3",
+    nombre: "Crtr Santos con Correa Negra",
+    categoria: "Relojes",
+    precio: 49.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/cartier-cuero.jpeg",
+    descripcion:
+      "Caja cuadrada de acabado plateado, esfera clara con números romanos y agujas azules.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "ap-royal-oak-negro-d3",
+    nombre: "AP Royal Oak Negro",
+    categoria: "Relojes",
+    precio: 59.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/ap-negro.jpeg",
+    descripcion:
+      "Esfera negra con fecha a las tres y bisel octogonal plateado con ocho tornillos visibles.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "rm-correa-negra-d3",
+    nombre: "RM con Correa Negra",
+    categoria: "Relojes",
+    precio: 59.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rm-negro.jpeg",
+    descripcion:
+      "Caja de acabado gris con tornillos visibles, esfera con detalles de color y correa negra.",
+    tallas: ["Talla única"],
+  },
+  {
+    id: "rm-correa-azul-marino-d3",
+    nombre: "RM con Correa Azul Marino",
+    categoria: "Relojes",
+    precio: 59.99,
+    estado: "disponible",
+    drop: 3,
+    imagen: "assets/productos/rm-azul-marino.jpeg",
+    descripcion:
+      "Correa azul marino y caja de acabado gris con tornillos visibles y detalles de color en la esfera.",
+    tallas: ["Talla única"],
+  },
+];
+
+// El Drop 3 aparece en el catálogo al completar la apertura y los 17 precios.
+if (
+  APERTURA_DROP_3 &&
+  productosDrop3.every(
+    (producto) => Number.isFinite(producto.precio) && producto.precio > 0,
+  )
+) {
+  DROPS.push({ id: 3, nombre: "Drop 3", apertura: APERTURA_DROP_3 });
+  PRODUCTOS.push(...productosDrop3);
+}
 
 function getProducto(id) {
   return PRODUCTOS.find((p) => p.id === id);
