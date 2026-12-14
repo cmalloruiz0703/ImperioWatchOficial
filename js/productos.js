@@ -846,7 +846,7 @@ const productosDrop3 = [
     nombre: "Rlx Yacht-Master con Correa Negra",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/yach.jpeg",
     descripcion:
@@ -906,7 +906,7 @@ const productosDrop3 = [
     nombre: "Rlx Daytona Panda",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/WhatsApp Image 2026-12-09 at 20.28.47.jpeg",
     descripcion:
@@ -978,7 +978,7 @@ const productosDrop3 = [
     nombre: "Rlx Submariner Negro",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/rlx-submarine-negro.jpeg",
     descripcion:
