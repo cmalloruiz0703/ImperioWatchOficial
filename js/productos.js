@@ -932,7 +932,7 @@ const productosDrop3 = [
     precio: 49.99,
     estado: "disponible",
     drop: 3,
-    imagen: "assets/productos/rlx-azulclarito.jpeg",
+    imagen: "assets/productos/rlx-azulclarito.jpeg?v=2",
     descripcion:
       "Esfera azul claro con motivo de panal, índices plateados y fecha a las tres.",
     tallas: ["Talla única"],
@@ -990,7 +990,7 @@ const productosDrop3 = [
     nombre: "Tissot PRX Verde",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/tissot.jpeg",
     descripcion:
