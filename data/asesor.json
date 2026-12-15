@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T19:12:28.927Z",
+ "generado": "2026-12-15T07:44:05.545Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1258,7 +1258,7 @@
    "nombre": "Rlx Land-Dweller Blanco",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/rlx-blanco.jpeg",
    "descripcion": "Esfera blanca con motivo de panal y bisel estriado de acabado plateado.",
