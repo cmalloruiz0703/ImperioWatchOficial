@@ -918,7 +918,7 @@ const productosDrop3 = [
     nombre: "Rlx Land-Dweller Blanco",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/rlx-blanco.jpeg",
     descripcion:
