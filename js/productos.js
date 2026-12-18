@@ -1026,7 +1026,7 @@ const productosDrop3 = [
     nombre: "AP Royal Oak Negro",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/ap-negro.jpeg",
     descripcion:
