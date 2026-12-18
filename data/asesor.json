@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T07:44:05.545Z",
+ "generado": "2026-12-18T21:45:57.604Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1457,7 +1457,7 @@
    "nombre": "AP Royal Oak Negro",
    "categoria": "Relojes",
    "precio": 59.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/ap-negro.jpeg",
    "descripcion": "Esfera negra con fecha a las tres y bisel octogonal plateado con ocho tornillos visibles.",
