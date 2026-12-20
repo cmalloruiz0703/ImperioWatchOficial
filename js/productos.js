@@ -870,7 +870,7 @@ const productosDrop3 = [
     nombre: "Rlx Land-Dweller Negro",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/rlx-negro.jpeg",
     descripcion:
@@ -882,7 +882,7 @@ const productosDrop3 = [
     nombre: "Rlx Sky-Dweller Azul",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/rlx-sky-azul.jpeg",
     descripcion:
@@ -1026,7 +1026,7 @@ const productosDrop3 = [
     nombre: "AP Royal Oak Negro",
     categoria: "Relojes",
     precio: 59.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/ap-negro.jpeg",
     descripcion:
