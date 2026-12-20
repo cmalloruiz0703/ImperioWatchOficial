@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T21:45:57.604Z",
+ "generado": "2026-12-20T20:16:47.221Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1170,7 +1170,7 @@
    "nombre": "Rlx Land-Dweller Negro",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/rlx-negro.jpeg",
    "descripcion": "Esfera negra con motivo de panal, números 6 y 9 y fecha a las tres.",
@@ -1192,7 +1192,7 @@
    "nombre": "Rlx Sky-Dweller Azul",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/rlx-sky-azul.jpeg",
    "descripcion": "Esfera azul con disco de 24 horas, bisel estriado y brazalete plateado.",
