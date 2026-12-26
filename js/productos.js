@@ -894,7 +894,7 @@ const productosDrop3 = [
     nombre: "Rlx Daytona Negro",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/WhatsApp Image 2026-12-09 at 20.28.45.jpeg",
     descripcion:
