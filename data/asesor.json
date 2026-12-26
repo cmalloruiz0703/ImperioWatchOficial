@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T20:16:47.221Z",
+ "generado": "2026-12-26T14:06:48.816Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1214,7 +1214,7 @@
    "nombre": "Rlx Daytona Negro",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/WhatsApp Image 2026-12-09 at 20.28.45.jpeg",
    "descripcion": "Esfera negra con tres subesferas de aros claros y bisel con escala taquimétrica.",
