@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T14:06:48.816Z",
+ "generado": "2026-12-29T18:45:14.689Z",
  "productos": [
   {
    "id": "rolex-batgirl",
@@ -1104,7 +1104,7 @@
    "nombre": "Reloj Time Is Money con Correa Negra",
    "categoria": "Relojes",
    "precio": 24.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/timemoy.jpeg",
    "descripcion": "Caja rectangular plateada, esfera blanca con números romanos y texto «Time Is Money» en rojo. Correa negra.",
@@ -1280,7 +1280,7 @@
    "nombre": "Rlx Land-Dweller Azul Claro",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/rlx-azulclarito.jpeg?v=2",
    "descripcion": "Esfera azul claro con motivo de panal, índices plateados y fecha a las tres.",
@@ -1301,7 +1301,7 @@
    "nombre": "Rlx Submariner Verde",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/rlx-submarine-verde.jpeg",
    "descripcion": "Esfera y bisel verdes con índices claros y brazalete plateado.",
@@ -1434,7 +1434,7 @@
    "nombre": "Crtr Santos con Correa Negra",
    "categoria": "Relojes",
    "precio": 49.99,
-   "estado": "disponible",
+   "estado": "agotado",
    "drop": 3,
    "imagen": "assets/productos/cartier-cuero.jpeg",
    "descripcion": "Caja cuadrada de acabado plateado, esfera clara con números romanos y agujas azules.",
