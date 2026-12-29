@@ -834,7 +834,7 @@ const productosDrop3 = [
     nombre: "Reloj Time Is Money con Correa Negra",
     categoria: "Relojes",
     precio: 24.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/timemoy.jpeg",
     descripcion:
@@ -930,7 +930,7 @@ const productosDrop3 = [
     nombre: "Rlx Land-Dweller Azul Claro",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/rlx-azulclarito.jpeg?v=2",
     descripcion:
@@ -942,7 +942,7 @@ const productosDrop3 = [
     nombre: "Rlx Submariner Verde",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/rlx-submarine-verde.jpeg",
     descripcion:
@@ -1014,7 +1014,7 @@ const productosDrop3 = [
     nombre: "Crtr Santos con Correa Negra",
     categoria: "Relojes",
     precio: 49.99,
-    estado: "disponible",
+    estado: "agotado",
     drop: 3,
     imagen: "assets/productos/cartier-cuero.jpeg",
     descripcion:
